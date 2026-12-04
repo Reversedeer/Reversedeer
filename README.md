@@ -49,25 +49,26 @@
 </picture>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-337%20hrs%2053%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-338%20hrs%2019%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
 ```text
 💬 Programming Languages: 
-Other                    29 hrs 4 mins       ████████████████████████░   96.66 % 
-Python                   22 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.25 % 
-JavaScript               18 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.05 % 
-Markdown                 13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.74 % 
-TOML                     5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.28 % 
+Other                    32 hrs 7 mins       ████████████████████████░   97.43 % 
+JavaScript               24 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.23 % 
+Markdown                 14 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.75 % 
+Python                   11 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.57 % 
+YAML                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.03 % 
 
 🔥 Editors: 
-Chrome                   28 hrs 37 mins      ████████████████████████░   95.11 % 
-VS Code                  1 hr 3 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   03.53 % 
-Codex Vscode             24 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.36 % 
+Chrome                   30 hrs 17 mins      ███████████████████████░░   91.86 % 
+Codex Vscode             1 hr 34 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.78 % 
+VS Code                  55 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.83 % 
+Claude Code              10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.53 % 
 
 💻 Operating System: 
-Windows                  30 hrs 5 mins       █████████████████████████   100.00 % 
+Windows                  32 hrs 58 mins      █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in Python** 
@@ -83,7 +84,7 @@ Go                       1 repo              ██░░░░░░░░░�
 
 
 
- Last Updated on 02/12/2026 21:10:10 UTC
+ Last Updated on 04/12/2026 00:46:51 UTC
 <!--END_SECTION:waka-->
 
 📈 My stats:
