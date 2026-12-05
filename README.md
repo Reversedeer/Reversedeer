@@ -49,26 +49,26 @@
 </picture>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-338%20hrs%2019%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-338%20hrs%2034%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
 ```text
 💬 Programming Languages: 
-Other                    32 hrs 7 mins       ████████████████████████░   97.43 % 
-JavaScript               24 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.23 % 
-Markdown                 14 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.75 % 
-Python                   11 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.57 % 
+Other                    32 hrs 29 mins      ████████████████████████░   97.60 % 
+JavaScript               24 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.22 % 
+Markdown                 14 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.74 % 
+Python                   8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.41 % 
 YAML                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.03 % 
 
 🔥 Editors: 
-Chrome                   30 hrs 17 mins      ███████████████████████░░   91.86 % 
-Codex Vscode             1 hr 34 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.78 % 
-VS Code                  55 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.83 % 
+Chrome                   30 hrs 18 mins      ███████████████████████░░   91.04 % 
+Codex Vscode             1 hr 39 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.97 % 
+VS Code                  1 hr 9 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   03.47 % 
 Claude Code              10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.53 % 
 
 💻 Operating System: 
-Windows                  32 hrs 58 mins      █████████████████████████   100.00 % 
+Windows                  33 hrs 17 mins      █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in Python** 
@@ -84,7 +84,7 @@ Go                       1 repo              ██░░░░░░░░░�
 
 
 
- Last Updated on 04/12/2026 00:46:51 UTC
+ Last Updated on 05/12/2026 07:12:58 UTC
 <!--END_SECTION:waka-->
 
 📈 My stats:
