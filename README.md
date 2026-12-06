@@ -55,20 +55,20 @@
 
 ```text
 💬 Programming Languages: 
-Other                    32 hrs 29 mins      ████████████████████████░   97.60 % 
-JavaScript               24 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.22 % 
-Markdown                 14 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.74 % 
-Python                   8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.41 % 
-YAML                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.03 % 
+Other                    31 hrs 54 mins      ████████████████████████░   96.25 % 
+JavaScript               51 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.57 % 
+Markdown                 17 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.86 % 
+CSS                      5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.25 % 
+Python                   0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.04 % 
 
 🔥 Editors: 
-Chrome                   30 hrs 18 mins      ███████████████████████░░   91.04 % 
-Codex Vscode             1 hr 39 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.97 % 
-VS Code                  1 hr 9 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   03.47 % 
-Claude Code              10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.53 % 
+Chrome                   28 hrs 25 mins      █████████████████████░░░░   85.79 % 
+Codex Vscode             2 hrs 53 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.72 % 
+VS Code                  1 hr 11 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.61 % 
+Claude Code              37 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.88 % 
 
 💻 Operating System: 
-Windows                  33 hrs 17 mins      █████████████████████████   100.00 % 
+Windows                  33 hrs 8 mins       █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in Python** 
@@ -84,7 +84,7 @@ Go                       1 repo              ██░░░░░░░░░�
 
 
 
- Last Updated on 05/12/2026 07:12:58 UTC
+ Last Updated on 06/12/2026 07:00:01 UTC
 <!--END_SECTION:waka-->
 
 📈 My stats:
