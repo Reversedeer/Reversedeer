@@ -48,6 +48,10 @@
   />
 </picture>
 
+📈 My stats:
+
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Reversedeer&show_icons=true&include_all_commits=true&theme=light_github)](https://github-stats-extended.vercel.app/api?username=Reversedeer&show_icons=true&include_all_commits=true&theme=light_github)
+
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-338%20hrs%2034%20mins-blue?style=flat)
 
@@ -86,8 +90,4 @@ Go                       1 repo              ██░░░░░░░░░�
 
  Last Updated on 06/12/2026 07:00:01 UTC
 <!--END_SECTION:waka-->
-
-📈 My stats:
-
-[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Reversedeer&show_icons=true&include_all_commits=true&theme=light_github)](https://github-stats-extended.vercel.app/api?username=Reversedeer&show_icons=true&include_all_commits=true&theme=light_github)
 
