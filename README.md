@@ -53,26 +53,26 @@
 [![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Reversedeer&show_icons=true&include_all_commits=true&theme=light_github)](https://github-stats-extended.vercel.app/api?username=Reversedeer&show_icons=true&include_all_commits=true&theme=light_github)
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-338%20hrs%2034%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-339%20hrs%208%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
 ```text
 💬 Programming Languages: 
-Other                    31 hrs 54 mins      ████████████████████████░   96.25 % 
-JavaScript               51 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.57 % 
-Markdown                 17 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.86 % 
-CSS                      5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.25 % 
-Python                   0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.04 % 
+Other                    29 hrs 11 mins      ██████████████████████░░░   86.67 % 
+JavaScript               2 hrs 12 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.56 % 
+CSS                      1 hr 17 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.85 % 
+Markdown                 33 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.65 % 
+HTML                     10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.54 % 
 
 🔥 Editors: 
-Chrome                   28 hrs 25 mins      █████████████████████░░░░   85.79 % 
-Codex Vscode             2 hrs 53 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.72 % 
-VS Code                  1 hr 11 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.61 % 
-Claude Code              37 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.88 % 
+Chrome                   24 hrs 56 mins      ███████████████████░░░░░░   74.02 % 
+Codex Vscode             4 hrs 49 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.31 % 
+VS Code                  3 hrs 18 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.82 % 
+Claude Code              37 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.85 % 
 
 💻 Operating System: 
-Windows                  33 hrs 8 mins       █████████████████████████   100.00 % 
+Windows                  33 hrs 41 mins      █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in Python** 
@@ -88,6 +88,6 @@ Go                       1 repo              ██░░░░░░░░░�
 
 
 
- Last Updated on 06/12/2026 07:00:01 UTC
+ Last Updated on 07/12/2026 07:36:47 UTC
 <!--END_SECTION:waka-->
 
