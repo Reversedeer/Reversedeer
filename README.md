@@ -53,26 +53,27 @@
 [![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Reversedeer&show_icons=true&include_all_commits=true&theme=light_github)](https://github-stats-extended.vercel.app/api?username=Reversedeer&show_icons=true&include_all_commits=true&theme=light_github)
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-339%20hrs%208%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-342%20hrs%2022%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
 ```text
 💬 Programming Languages: 
-Other                    29 hrs 11 mins      ██████████████████████░░░   86.67 % 
-JavaScript               2 hrs 12 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.56 % 
-CSS                      1 hr 17 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.85 % 
-Markdown                 33 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.65 % 
-HTML                     10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.54 % 
+Other                    32 hrs 36 mins      ████████████████████░░░░░   81.46 % 
+JavaScript               4 hrs 14 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.61 % 
+CSS                      1 hr 37 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.04 % 
+Markdown                 42 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.78 % 
+Docker                   13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.57 % 
 
 🔥 Editors: 
-Chrome                   24 hrs 56 mins      ███████████████████░░░░░░   74.02 % 
-Codex Vscode             4 hrs 49 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.31 % 
-VS Code                  3 hrs 18 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.82 % 
-Claude Code              37 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.85 % 
+Chrome                   28 hrs 59 mins      ██████████████████░░░░░░░   72.41 % 
+Codex Vscode             6 hrs 28 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.19 % 
+VS Code                  3 hrs 54 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.77 % 
+Claude Code              37 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.55 % 
+Copilot CLI              1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.08 % 
 
 💻 Operating System: 
-Windows                  33 hrs 41 mins      █████████████████████████   100.00 % 
+Windows                  40 hrs 2 mins       █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in Python** 
@@ -88,6 +89,6 @@ Go                       1 repo              ██░░░░░░░░░�
 
 
 
- Last Updated on 07/12/2026 07:36:47 UTC
+ Last Updated on 08/12/2026 10:39:48 UTC
 <!--END_SECTION:waka-->
 
