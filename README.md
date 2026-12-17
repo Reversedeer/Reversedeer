@@ -59,19 +59,16 @@
 
 ```text
 💬 Programming Languages: 
-Other                    13 hrs 35 mins      ████████████████████████░   94.58 % 
-Markdown                 14 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.63 % 
-JavaScript               12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.42 % 
-Git Config               9 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.14 % 
-YAML                     4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.49 % 
+Other                    12 hrs 28 mins      █████████████████████████   99.86 % 
+JavaScript               0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.13 % 
+Markdown                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.02 % 
 
 🔥 Editors: 
-Chrome                   13 hrs 48 mins      ████████████████████████░   96.05 % 
-Codex Vscode             27 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.22 % 
-VS Code                  6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.74 % 
+Chrome                   12 hrs 28 mins      █████████████████████████   99.98 % 
+VS Code                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.02 % 
 
 💻 Operating System: 
-Windows                  14 hrs 22 mins      █████████████████████████   100.00 % 
+Windows                  12 hrs 29 mins      █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in Python** 
@@ -87,6 +84,6 @@ Go                       1 repo              ██░░░░░░░░░�
 
 
 
- Last Updated on 16/12/2026 11:34:33 UTC
+ Last Updated on 17/12/2026 05:29:41 UTC
 <!--END_SECTION:waka-->
 
