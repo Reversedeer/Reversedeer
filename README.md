@@ -53,20 +53,20 @@
 [![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Reversedeer&show_icons=true&include_all_commits=true&theme=light_github)](https://github-stats-extended.vercel.app/api?username=Reversedeer&show_icons=true&include_all_commits=true&theme=light_github)
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-347%20hrs%2029%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-347%20hrs%2046%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
 ```text
 💬 Programming Languages: 
-Other                    11 hrs 50 mins      ████████████████████████░   97.54 % 
-JavaScript               17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.46 % 
+Other                    10 hrs 47 mins      ████████████████████████░   97.31 % 
+JavaScript               17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.69 % 
 
 🔥 Editors: 
-Chrome                   12 hrs 8 mins       █████████████████████████   100.00 % 
+Chrome                   11 hrs 5 mins       █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Windows                  12 hrs 8 mins       █████████████████████████   100.00 % 
+Windows                  11 hrs 5 mins       █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in Python** 
@@ -82,6 +82,6 @@ Go                       1 repo              ██░░░░░░░░░�
 
 
 
- Last Updated on 20/12/2026 04:37:02 UTC
+ Last Updated on 21/12/2026 05:02:24 UTC
 <!--END_SECTION:waka-->
 
