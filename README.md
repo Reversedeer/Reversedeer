@@ -59,14 +59,20 @@
 
 ```text
 💬 Programming Languages: 
-Other                    9 hrs 36 mins       ████████████████████████░   96.99 % 
-JavaScript               17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.01 % 
+Other                    12 hrs              ██████████████████████░░░   88.63 % 
+JavaScript               43 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.38 % 
+Python                   26 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.21 % 
+Bash                     12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.54 % 
+CSS                      4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.51 % 
 
 🔥 Editors: 
-Chrome                   9 hrs 54 mins       █████████████████████████   100.00 % 
+Chrome                   10 hrs 2 mins       ███████████████████░░░░░░   74.04 % 
+VS Code                  3 hrs 7 mins        ██████░░░░░░░░░░░░░░░░░░░   23.10 % 
+Codex Vscode             15 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.88 % 
+Claude Code              7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.98 % 
 
 💻 Operating System: 
-Windows                  9 hrs 54 mins       █████████████████████████   100.00 % 
+Windows                  13 hrs 33 mins      █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in Python** 
@@ -82,6 +88,6 @@ Go                       1 repo              ██░░░░░░░░░�
 
 
 
- Last Updated on 22/12/2026 06:20:53 UTC
+ Last Updated on 23/12/2026 05:40:58 UTC
 <!--END_SECTION:waka-->
 
