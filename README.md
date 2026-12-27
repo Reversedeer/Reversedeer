@@ -59,21 +59,21 @@
 
 ```text
 💬 Programming Languages: 
-Other                    10 hrs 40 mins      ███████████████░░░░░░░░░░   59.76 % 
-Python                   1 hr 37 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.05 % 
-JavaScript               1 hr 24 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.87 % 
-YAML                     1 hr 6 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   06.22 % 
-JSON                     1 hr                █░░░░░░░░░░░░░░░░░░░░░░░░   05.62 % 
+Other                    6 hrs 9 mins        ████████████░░░░░░░░░░░░░   46.46 % 
+Python                   1 hr 37 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.21 % 
+JavaScript               1 hr 18 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.87 % 
+YAML                     1 hr 6 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   08.40 % 
+JSON                     1 hr                ██░░░░░░░░░░░░░░░░░░░░░░░   07.58 % 
 
 🔥 Editors: 
-Chrome                   9 hrs 23 mins       █████████████░░░░░░░░░░░░   52.52 % 
-VS Code                  6 hrs 12 mins       █████████░░░░░░░░░░░░░░░░   34.70 % 
-Codex Vscode             2 hrs               ███░░░░░░░░░░░░░░░░░░░░░░   11.20 % 
-Copilot CLI              8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.83 % 
-Claude Code              7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.74 % 
+Chrome                   6 hrs 32 mins       ████████████░░░░░░░░░░░░░   49.38 % 
+VS Code                  4 hrs 25 mins       ████████░░░░░░░░░░░░░░░░░   33.38 % 
+Codex Vscode             2 hrs               ████░░░░░░░░░░░░░░░░░░░░░   15.11 % 
+Copilot CLI              8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.12 % 
+Claude Code              7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.00 % 
 
 💻 Operating System: 
-Windows                  17 hrs 52 mins      █████████████████████████   100.00 % 
+Windows                  13 hrs 14 mins      █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in Python** 
@@ -89,6 +89,6 @@ Go                       1 repo              ██░░░░░░░░░�
 
 
 
- Last Updated on 26/12/2026 05:29:44 UTC
+ Last Updated on 27/12/2026 05:18:16 UTC
 <!--END_SECTION:waka-->
 
