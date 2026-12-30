@@ -59,21 +59,20 @@
 
 ```text
 💬 Programming Languages: 
-Other                    4 hrs 10 mins       █████████░░░░░░░░░░░░░░░░   37.01 % 
-Python                   1 hr 37 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.36 % 
-JavaScript               1 hr 18 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.61 % 
-YAML                     1 hr 6 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   09.88 % 
-JSON                     1 hr                ██░░░░░░░░░░░░░░░░░░░░░░░   08.92 % 
+Other                    2 hrs 4 mins        ███████░░░░░░░░░░░░░░░░░░   26.78 % 
+Python                   1 hr 10 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.28 % 
+YAML                     1 hr 5 mins         ████░░░░░░░░░░░░░░░░░░░░░   14.15 % 
+JSON                     1 hr                ███░░░░░░░░░░░░░░░░░░░░░░   12.98 % 
+JavaScript               41 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.93 % 
 
 🔥 Editors: 
-Chrome                   4 hrs 33 mins       ██████████░░░░░░░░░░░░░░░   40.46 % 
-VS Code                  4 hrs 25 mins       ██████████░░░░░░░░░░░░░░░   39.26 % 
-Codex Vscode             2 hrs               ████░░░░░░░░░░░░░░░░░░░░░   17.78 % 
-Copilot CLI              8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.32 % 
-Claude Code              7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.18 % 
+VS Code                  3 hrs 22 mins       ███████████░░░░░░░░░░░░░░   43.72 % 
+Chrome                   2 hrs 27 mins       ████████░░░░░░░░░░░░░░░░░   31.72 % 
+Codex Vscode             1 hr 45 mins        ██████░░░░░░░░░░░░░░░░░░░   22.64 % 
+Copilot CLI              8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.93 % 
 
 💻 Operating System: 
-Windows                  11 hrs 15 mins      █████████████████████████   100.00 % 
+Windows                  7 hrs 44 mins       █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in Python** 
@@ -89,6 +88,6 @@ Go                       1 repo              ██░░░░░░░░░�
 
 
 
- Last Updated on 29/12/2026 06:48:52 UTC
+ Last Updated on 30/12/2026 05:52:11 UTC
 <!--END_SECTION:waka-->
 
