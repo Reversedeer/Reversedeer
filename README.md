@@ -59,20 +59,20 @@
 
 ```text
 💬 Programming Languages: 
-Other                    2 hrs 4 mins        ███████░░░░░░░░░░░░░░░░░░   26.78 % 
-Python                   1 hr 10 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.28 % 
-YAML                     1 hr 5 mins         ████░░░░░░░░░░░░░░░░░░░░░   14.15 % 
-JSON                     1 hr                ███░░░░░░░░░░░░░░░░░░░░░░   12.98 % 
-JavaScript               41 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.93 % 
+YAML                     53 mins             ███████████░░░░░░░░░░░░░░   42.14 % 
+Git Config               21 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.39 % 
+Other                    19 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.58 % 
+JavaScript               10 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.41 % 
+Bash                     10 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.24 % 
 
 🔥 Editors: 
-VS Code                  3 hrs 22 mins       ███████████░░░░░░░░░░░░░░   43.72 % 
-Chrome                   2 hrs 27 mins       ████████░░░░░░░░░░░░░░░░░   31.72 % 
-Codex Vscode             1 hr 45 mins        ██████░░░░░░░░░░░░░░░░░░░   22.64 % 
-Copilot CLI              8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.93 % 
+VS Code                  1 hr 5 mins         █████████████░░░░░░░░░░░░   51.81 % 
+Chrome                   32 mins             ██████░░░░░░░░░░░░░░░░░░░   25.44 % 
+Codex Vscode             19 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.66 % 
+Copilot CLI              8 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   07.10 % 
 
 💻 Operating System: 
-Windows                  7 hrs 44 mins       █████████████████████████   100.00 % 
+Windows                  2 hrs 5 mins        █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in Python** 
@@ -88,6 +88,6 @@ Go                       1 repo              ██░░░░░░░░░�
 
 
 
- Last Updated on 30/12/2026 05:52:11 UTC
+ Last Updated on 31/12/2026 05:54:01 UTC
 <!--END_SECTION:waka-->
 
